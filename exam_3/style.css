@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Golos+Text:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nosifer&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1110px;
+    margin: auto;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    background-color: #014E56;
+    padding-bottom: 120px;
+}
+
+.btn {
+    width: 130px;
+    background-color: #014E56;
+    border-radius: 24px;
+    padding: 9px;
+    color: #FFFFFF;
+    outline: auto;
+}
+
+nav {
+    color: #FFFFFF;
+    padding: 40px;
+    justify-content: space-between;
+    display: flex;
+
+}
+
+ul li a {
+    color: #FFFFFF;
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+}
+
+.card_1 {
+    display: flex;
+    gap: 55px;
+    align-items: center;
+}
+
+.card_big {
+    display: flex;
+    gap: 130px;
+    color: #FFFFFF;
+    margin-top: 120px;
+}
+
+.p_1 {
+    width: 650px;
+}
+
+.p_2 {
+    font-size: 64px;
+}
+
+.section_1 {
+    background-color: #004047;
+}
+
+.p_3 {
+    font-size: 48px;
+    text-align: center;
+    color: #FFFFFF;
+    padding: 71px;
+}
+
+.s_1 {
+    width: 350px;
+    background-color: #012F34;
+    padding: 44px 120px;
+    position: relative;
+}
+
+.logo {
+    position: absolute;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.s_p {
+    color: #79C8C7;
+    margin-top: 23px;
+}
+
+.s_p_1 {
+    color: #FFFFFF;
+    width: 302px;
+    margin-top: 5px;
+}
+
+.big_s {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+
+
+.s_2 {
+    width: 350px;
+    background-color: #012F34;
+    padding: 44px 120px;
+    position: relative;
+}
+
+.img {
+    position: absolute;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.mini_1 {
+    color: #79C8C7;
+    margin-top: 23px;
+}
+
+.mini_2 {
+    color: #FFFFFF;
+    width: 302px;
+    margin-top: 5px;
+}
+
+
+.s_3 {
+    width: 350px;
+    background-color: #012F34;
+    padding: 44px 120px;
+}
+
+.icon {
+    position: absolute;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.i_p {
+    color: #79C8C7;
+    margin-top: 23px;
+}
+
+.i_p_2 {
+    color: #FFFFFF;
+    width: 302px;
+    margin-top: 5px;
+}
+
+.s_12 {
+    display: flex;
+    gap: 30px;
+}
+
+.section_2 {
+    background-color: #012F34;
+}
+
+.s_s {
+    font-size: 48px;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 113px;
+}
+
+.img_big {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.logo_1 {
+    width: 165px;
+}
+
+.logo_2 {
+    width: 184px;
+}
+
+.logo_3 {
+    width: 180px;
+}
+
+.logo_4 {
+    width: 165px;
+}
+
+.logo_5 {
+    width: 98px;
+}
+
+.section_3 {
+    background-color: #F67E7E;
+}
+
+.r_d {
+    font-size: 48px;
+    text-align: center;
+}
+
+.r_btn {
+    display: flex;
+    gap: 260px;
+    justify-content: center;
+    padding-top: 76px;
+}
+
+.btn_2 {
+    width: 130px;
+    color: #012F34;
+    background-color: #F67E7E;
+    padding: 9px;
+    border-radius: 24px;
+    outline: auto;
+    font-size: 18px;
+}
+
+footer {
+    background-color: #002529;
+}
+
+h2 {
+    color: #FFFFFF;
+}
+
+.i_l {
+    display: flex;
+    padding: 48px;
+    gap: 840px;
+}
+.a_l{
+    gap: 16px;
+}
+.container{
+    margin: auto;
+}
+
+@media (max-width: 768px) {
+    .card_big {
+        display: block;
+        margin-top: 24px;
+        text-align: center;
+    }
+
+    .p_3 {
+        font-size: 32px;
+    }
+
+    .s_12 {
+        display: flex;
+        gap: 11px;
+    }
+
+    .s_3 {
+        margin-top: 557px;
+    }
+
+    .s_s {
+        font-size: 32px;
+    }
+
+    .section_2 {
+        background-color: #004047;
+    }
+
+    .logo_1 {
+        width: 103px;
+    }
+
+    .logo_2 {
+        width: 114px;
+    }
+
+    .logo_3 {
+        width: 112px;
+    }
+
+    .logo_4 {
+        width: 103px;
+    }
+
+    .logo_5 {
+        width: 61px;
+    }
+}
